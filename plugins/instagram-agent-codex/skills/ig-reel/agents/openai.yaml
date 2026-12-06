@@ -1,0 +1,4 @@
+interface:
+  display_name: "Instagram Reel"
+  short_description: "Score Reel hooks and time a shooting script"
+  default_prompt: "Use $ig-reel to score three Reel hooks and build a timed script."

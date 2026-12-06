@@ -1,0 +1,4 @@
+interface:
+  display_name: "Instagram Comment Replies"
+  short_description: "Triage and draft replies to post comments"
+  default_prompt: "Use $ig-reply to triage these comments and draft replies."

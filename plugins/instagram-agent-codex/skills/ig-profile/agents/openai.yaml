@@ -1,0 +1,4 @@
+interface:
+  display_name: "Instagram Profile Audit"
+  short_description: "Score and rewrite an Instagram profile"
+  default_prompt: "Use $ig-profile to score my profile from the screenshots and prioritize the edits."

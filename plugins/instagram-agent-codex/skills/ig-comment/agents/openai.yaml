@@ -1,0 +1,4 @@
+interface:
+  display_name: "Instagram Comment"
+  short_description: "Draft specific comments on other accounts"
+  default_prompt: "Use $ig-comment to draft two distinct comments for the post I shared."

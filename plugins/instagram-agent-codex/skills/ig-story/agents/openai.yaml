@@ -1,0 +1,4 @@
+interface:
+  display_name: "Instagram Stories"
+  short_description: "Write an Instagram Story sequence"
+  default_prompt: "Use $ig-story to make a five-frame story from my notes."

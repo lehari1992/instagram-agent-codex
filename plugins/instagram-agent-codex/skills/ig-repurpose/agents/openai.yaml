@@ -1,0 +1,4 @@
+interface:
+  display_name: "Instagram Repurposing"
+  short_description: "Extract Instagram posts from one long asset"
+  default_prompt: "Use $ig-repurpose to turn this transcript into standalone video and carousel ideas."

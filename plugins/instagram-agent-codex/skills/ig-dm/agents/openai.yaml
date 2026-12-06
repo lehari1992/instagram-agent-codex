@@ -1,0 +1,4 @@
+interface:
+  display_name: "Instagram Direct Message"
+  short_description: "Write a tailored Instagram DM or follow-up"
+  default_prompt: "Use $ig-dm to draft a short partnership pitch with follow-ups."

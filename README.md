@@ -1,58 +1,163 @@
-# Instagram Agent for Codex
+# IG Master Plugin - Codex - LeHari
 
-**13 skills for creators who plan, write, and review Instagram content in OpenAI Codex.**
+**Record on your phone, edit in ChatGPT Work, and get back a vertical Reel.** Attach a clip in a supported Work session, describe the edit, and review the finished MP4 in the conversation. The open-source Codex plugin includes **70 visual presets, 10 sound effects, and a brand setup that carries your choices from one edit to the next**.
 
-I’m Haris Memić, an architect and creator. I use Instagram to talk about design, business, and life in China. I wanted a practical way to turn things that actually happened into posts I’d say out loud. So I adapted this Instagram toolkit for the Codex workflow I use.
+I’m Haris Memić, an architect and creator based in Shenzhen. I built LeHari for the way I record. I pick up my phone, tell a story, and turn the best part into a Reel. I wanted to direct the edit in plain language and have the result feel like something I would post myself.
 
-Give it a rough idea and it’ll write three Reel openings, compare them, and turn one into a timed script. Give it a transcript and it’ll pull out the parts that can stand on their own. Give it your Insights and it’ll help you spot what’s worth doing again.
+[Phone quick start](#edit-from-your-phone) · [Brand setup](#set-up-your-brand) · [Presets and sound](#presets-and-sound) · [Install](#install)
 
-It’s free and MIT-licensed. The local tools run on Python. Drafting, scoring, and planning need no Instagram login or API key. When the draft is ready, you decide what to post.
+## Edit from your phone
+
+1. Open **ChatGPT → Work** and start a conversation with **IG Master Plugin - Codex - LeHari** available. The skill needs the actual video file in its editing environment.
+2. Attach an **MP4 or MOV** with **Add photos & files**. If the recording does not appear in Photos, save it to Files and attach it there. If the session accepts ZIPs but rejects the video directly, put just that one video in a ZIP in Files and attach the ZIP.
+3. Ask for the edit. For the first project, share your style preferences or write **“skip the setup and use balanced editing.”** You can describe changes just as you would to an editor.
+4. Review the portrait preview or download the finished **1080 × 1920 H.264 MP4**. Continue in the same project to revise the cut or reuse your brand profile.
+
+> Use IG Master Plugin - Codex - LeHari to edit this video as a Reel. Find the strongest spoken hook, tighten the pauses, keep my voice, and add captions. When I mention a message, show a typing bubble and a soft notification. When someone follows me, animate the Follow button. Keep it under 60 seconds and return the MP4 here.
+
+On a supported phone workflow, the upload, edit instructions, review, and download happen in ChatGPT. The render runs in the Work execution environment. Direct video attachments and access to plugins and execution depend on the client, account, and workspace. Local Codex can render from an MP4 or MOV on your computer when a Work session cannot expose the file. Editing requires no Instagram sign-in. [ChatGPT Work on your phone](https://developers.openai.com/training/walkthroughs/working-on-your-phone) · [LeHari phone workflow](plugins/instagram-agent-codex/skills/lehari-instagram-growth/references/mobile-workflow.md)
+
+## Set up your brand
+
+The first time you edit in a project, the skill asks for the brand name and audience, colors, fonts, and editing intensity. You can also specify a caption language, describe the voice you use on camera, or provide a reference clip. Share the details you have and use defaults for the rest.
+
+| Editing intensity | What it changes |
+| --- | --- |
+| **Minimal** | Fewer automatic callouts, more space between them, and quieter sound with one sound per suggested cue |
+| **Balanced** | Story-led captions and graphics, with sound at meaningful beats |
+| **Bold** | More opportunities for speech-triggered animation, with the same checks for clear timing and overlap |
+
+LeHari saves the choices in the project’s `instagram-workspace/brand.json`. Use the same project or attach that profile when you start another editing session. Say **“Update my brand settings”** to change a preference. For a one-off edit, say **“Use minimal editing for this Reel only.”** The profile can set custom HEX colors and map the bundled fonts to headings, body text, and other supported typography roles. Some preset artwork uses its own fixed accents.
+
+> My brand is Studio North. My audience is small business owners. Use warm white, charcoal, and #C45535 for accents. Use Anton for titles and Inter for body text. Captions in English. Keep the edits minimal and the sound quiet.
+
+[Brand setup guide](plugins/instagram-agent-codex/skills/lehari-instagram-growth/references/brand-profile.md) · [Example brand profile](docs/examples/brand.json)
+
+## Presets and sound
+
+![Twelve actual LeHari preset outputs, including orbit, message typing, follow click, editorial split, refractive glass, animated gradient, and a chrome logo](docs/images/lehari-motion-presets.png)
+
+The gallery shows real preset renders on an original illustrated demo. The **70 presets** include the original 56, four Studio looks, three speech-triggered story effects, three editorial presets, and four effects inspired by web motion.
+
+| What you want on screen | Try |
+| --- | --- |
+| A title that moves with the first line | Editorial Reveal, Backdrop Word, Contrast Stamp, Headline Box |
+| A clean layout with you and a visual example | Editorial Split, B-roll Split, Split Headline |
+| A tracked presenter or camera-like movement | Subject Lock, Spotlight, Orbit, Slow Push, Speed Ramp |
+| A product, screenshot, or data point in a card | Frosted Inbox, Carousel Spin, Phone Fan, Liquid Glass Graph |
+| A message, incoming call, or follow on a spoken phrase | Message Typing, Phone Alert, Follow Click |
+| Portrait grading, animated captions, or illustrative B-roll | Cinematic Portrait, Kinetic Caption, Story Cutaway |
+| A rotating 3D object, refractive glass, a moving gradient, or a liquid-metal logo | Orbit Object 3D, Refract Glass, Flow Gradient, Chrome Logo |
+
+Put graphics above or below the presenter, on either side, full-screen, or inside a custom region. The Studio adds motion blur, background defocus where a person matte is available, and eight bundled font families. The renderer can time a keyboard tap to text, a chime to a notification, or a click to the Follow button. It suggests cues from recognized English and common Bosnian, Croatian, Montenegrin, and Serbian phrases. Check the suggested cues against the recording before rendering.
+
+The ten synthesized sounds are **click, swoosh, riser, crack, phone ring, vibration, notification, keyboard, pop, and dismiss**. They mix under the original audio. LeHari also supports assembled timelines, cutaways, voiceover, ducked music, and alternate hooks.
+
+[Preset catalog and placement](plugins/instagram-agent-codex/skills/lehari-instagram-growth/references/presets-56.md) · [Studio effects](plugins/instagram-agent-codex/skills/lehari-instagram-growth/references/studio-motion.md) · [Speech and sound cues](plugins/instagram-agent-codex/skills/lehari-instagram-growth/references/story-cues.md)
+
+## Compare the original with the finished edit
+
+Request **“Show the original on the left and the finished edit on the right.”** The comparison gives the edited shot the larger panel and keeps the sound on one track. Both sides play on the same clock. If your edit uses trims from a single original, provide the timeline JSON so the left side follows those same cuts with its original look. Branded labels and an optional CTA make the comparison easy to share as its own vertical MP4. Use the original vertical edit when you only want the finished Reel.
+
+```bash
+LEHARI_SKILL=plugins/instagram-agent-codex/skills/lehari-instagram-growth
+python3 "$LEHARI_SKILL/scripts/reel_compare.py" original.mp4 final-edit.mp4 compare.mp4 \
+  --cta "From recording to Reel"
+```
+
+[Editorial editing and synchronized comparison](plugins/instagram-agent-codex/skills/lehari-instagram-growth/references/editorial-comparison.md)
+
+## Asset library
+
+Search the built-in presets and sounds, browse a folder of your own reusable footage or graphics, or look up optional external tools with their license notes. The bundled tools run independently. External entries link to their maintainers and show how to evaluate or use the source on its own terms.
+
+[Cindy Zhu’s four GitHub picks](https://cindyzhu.com.au/guides/4-github-design-repos) have corresponding native preset recipes. Ask for a rotating 3D accent, a card that refracts the actual footage behind it, a moving gradient, or a chrome reveal using your transparent PNG logo. Each renders into the Reel through the normal editing workflow. [Motion presets and example timeline](plugins/instagram-agent-codex/skills/lehari-instagram-growth/references/web-motion-presets.md)
+
+```bash
+LEHARI_SKILL=plugins/instagram-agent-codex/skills/lehari-instagram-growth
+python3 "$LEHARI_SKILL/scripts/reel_library.py" --json
+python3 "$LEHARI_SKILL/scripts/reel_library.py" --query caption
+python3 "$LEHARI_SKILL/scripts/reel_library.py" --kind external --query "Cindy Zhu"
+python3 "$LEHARI_SKILL/scripts/reel_library.py" --kind project --assets instagram-workspace/assets
+```
+
+[Library contents, source links, and license notes](plugins/instagram-agent-codex/skills/lehari-instagram-growth/references/asset-library.md)
 
 ## Install
 
-Download the package from [Releases](https://github.com/lehari1992/instagram-agent-codex/releases), extract it, and open a terminal in the extracted folder. Run:
+### Codex CLI or desktop
+
+Add the GitHub marketplace in Codex CLI:
 
 ```bash
-codex plugin marketplace add .
+codex plugin marketplace add lehari1992/instagram-agent-codex
 codex plugin add instagram-agent-codex@instagram-agent-local
 ```
 
-In the desktop app, add the marketplace with the first command, then select **Instagram Agent Local → Instagram Agent for Codex** in the Plugins Directory. Start a fresh conversation and select a skill by name.
+From a local clone, use `codex plugin marketplace add .` in the repository root and run the same plugin installation command. In supported desktop versions, open **Plugins → IG Master Plugin - Codex - LeHari**. In a new conversation, invoke `$lehari-instagram-growth`. [OpenAI plugin packaging and marketplace guide](https://developers.openai.com/plugins/build/plugins)
 
-## The 13 skills
+### ChatGPT Work on web or mobile
 
-| Skill | What I use it for |
+Use **IG Master Plugin - Codex - LeHari** if it appears under **Plugins → Skills**. For a supported workspace, use its ChatGPT web plugin upload or GitHub marketplace import to make the plugin available. If you have the ability to upload a custom skill, the skill folder is [here](plugins/instagram-agent-codex/skills/lehari-instagram-growth). Open a new Work chat on your phone once the skill is available to your account. The GitHub marketplace above installs it in Codex. Availability on other surfaces follows the ChatGPT account or workspace setup. [Skills in ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) · [Plugin installation and ZIP upload](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt)
+
+### Editing tools
+
+Local rendering needs Python 3.10+, FFmpeg and ffprobe, and Pillow for motion overlays. Use an FFmpeg build with H.264 encoding and subtitle rendering if you want burned-in captions. Optional speech transcription uses faster-whisper and a downloaded local model. Optional OpenCV face tracking and a local person-matte model power subject lock and foreground/background layers. The carousel renderer can use Chromium. Work can use the same local tools in an execution environment where they are available.
+
+```bash
+LEHARI_SKILL=plugins/instagram-agent-codex/skills/lehari-instagram-growth
+python3 -m pip install Pillow
+python3 "$LEHARI_SKILL/scripts/reel_intake.py" doctor
+python3 "$LEHARI_SKILL/scripts/setup_reel_speech.py" --with-face
+python3 "$LEHARI_SKILL/scripts/reel_presets.py" catalog --all
+python3 "$LEHARI_SKILL/scripts/reel_sfx.py" list
+```
+
+The speech setup prints an interpreter and a model path. Use that interpreter for speech intake and tracking. Provide the cleaned transcript on the edited video’s clock when generating cue suggestions. To run a branded cue test with existing local footage and a word-timed transcript:
+
+```bash
+python3 "$LEHARI_SKILL/scripts/reel_brand.py" show docs/examples/brand.json
+python3 "$LEHARI_SKILL/scripts/reel_studio.py" render input.mp4 branded-cut.mp4 --brand docs/examples/brand.json --hook "My first line" --captions captions.srt
+python3 "$LEHARI_SKILL/scripts/reel_presets.py" story edited-input.mp4 transcript.json cues.json --brand docs/examples/brand.json
+python3 "$LEHARI_SKILL/scripts/reel_presets.py" plan edited-input.mp4 cues.json
+python3 "$LEHARI_SKILL/scripts/reel_presets.py" render edited-input.mp4 cues.json story-edit.mp4
+```
+
+Use the simple render command for a branded hook and subtitles. Use the story and preset commands for speech-triggered graphics and sound. Inspect the suggestions before rendering. When the phrase planner finds no appropriate cues, edit the project to add the timed layers or sounds you want. [Intake and transcription](plugins/instagram-agent-codex/skills/lehari-instagram-growth/references/intake.md)
+
+## Plan, publish, and measure Reels
+
+The editing workflow also works as part of an Instagram content cycle. Use your actual audience, offer, voice, and previous data to choose one variable to test. Generate alternative hooks or scripts, cut a Reel, write the caption, and review the result.
+
+To publish via LeHari, connect an eligible Instagram Creator or Business account through Meta authorization. Supply the finished media on a direct HTTPS URL, queue the post, and approve the exact account, asset, caption, format, and time. Trial Reel publishing depends on account eligibility and Meta support. The local queue defaults to two posts per rolling day and can be configured up to ten within Meta’s limits. A scheduler and an authorized environment are required for unattended polling or publication.
+
+LeHari can collect the Insights fields your account and API provide, including average watch time and skip rate when available. Set up runs around 24 hours, 72 hours, and seven days to compare similar posts at similar ages. You can import points from a retention chart you have and flag organic results for review. The zero-to-100,000 playbook is a goal-setting and testing guide.
+
+[Connect and publish](plugins/instagram-agent-codex/skills/lehari-instagram-growth/references/operations.md) · [Research and experiments](plugins/instagram-agent-codex/skills/lehari-instagram-growth/references/experiment-design.md)
+
+## The 14 skills in the plugin
+
+| Skill | What it does |
 | --- | --- |
-| `ig-reel` | Compare three openings. Get a timed script, shot beats, and separate on-screen text. |
-| `ig-viral` | Find what beat an account’s own median and build a swipe file from the examples. |
-| `ig-caption` | Check what fits before “more,” place the main action early, and lint the whole caption. |
-| `ig-carousel` | Write the cover, slides, caption, and alt text. Export 1080 × 1350 PNGs with Chromium. |
-| `ig-story` | Plan each frame, choose a sticker or question, and decide what to do with the answers. |
-| `ig-profile` | Review the profile with a 12-part rubric and prioritize practical edits. |
-| `ig-plan` | Build a weekly plan around real stories, audience Insights, and available time. |
-| `ig-human` | Edit stiff copy, flag stock phrasing, and see what changed. |
-| `ig-comment` | Draft specific comments for someone else’s post in distinct styles. |
-| `ig-reply` | Sort comments on my own posts and spot questions that deserve a Reel. |
-| `ig-dm` | Draft keyword replies, warm introductions, collab pitches, and follow-ups. |
-| `ig-repurpose` | Find standalone clips, hooks, and carousel ideas in a longer source. |
-| `ig-audit` | Compare posts using my own Insights and pick something specific to test next. |
+| `lehari-instagram-growth` | Edit originals, reuse a brand profile, run experiments, queue posts, and review Insights |
+| `ig-reel` | Compare hooks and turn one into a timed Reel script |
+| `ig-viral` | Compare researched Reels with the account’s usual performance |
+| `ig-caption` | Draft captions with an action and a clear opening |
+| `ig-carousel` | Write slides, captions, and alt text, and render carousel images |
+| `ig-story` | Map Stories by beat, sticker, and follow-up |
+| `ig-profile` | Review the bio, positioning, and pinned posts |
+| `ig-plan` | Build a weekly plan from your audience and prior results |
+| `ig-human` | Revise phrasing to fit how you actually speak |
+| `ig-comment` | Draft comments on other creators’ posts |
+| `ig-reply` | Draft replies and find audience questions worth a Reel |
+| `ig-dm` | Draft keyword, introduction, collaboration, and follow-up messages |
+| `ig-repurpose` | Pull standalone clips and carousel ideas from a longer source |
+| `ig-audit` | Review your Insights and pick one change to test |
 
-## A real example
+## Development and credits
 
-I tested it on a video I’d written about trying to fit too much into one day. Halfway through, there was a better story. When I raised my prices, some clients left. I ended up working less and earning more.
+```bash
+python3 -m unittest discover -s tests -p '*test*.py'
+```
 
-1. **Repurpose.** Pull that story out of the longer script. It can carry a Reel on its own.
-2. **Reel.** Compare three distinct openings. I picked the shortest, shown here in English: **“Fewer clients. I earned more.”** The original Montenegrin opening took about 1.8 seconds at the example pace. The script came to about 22 seconds across eight beats.
-3. **Caption.** Put the save prompt in the first line. The opening fit within the feed preview estimate. The English checker missed the Montenegrin verb for “save,” so I checked that line by hand.
-
-Try this with any story from your week:
-
-> Use `ig-reel` to turn these notes into a 25-second Reel. Give me three possible opening lines, time the script, and write the words I should put on screen.
-
-## A few things worth knowing
-
-The package includes 26 hook formulas, a voice template, and local Python tools for scoring, timing, caption checks, editing, and research. Keep working files in `instagram-workspace/` if you want the skills to build on your earlier posts and ideas.
-
-The English hook and copy scores catch writing problems you can fix before recording. Use a read-through and your own retention data to judge the result. For research, bring readable public sources, screenshots, or an export. The optional carousel renderer needs Chrome, Chromium, or Edge.
-
-The download includes the source, test suite, workflow notes, MIT license, and upstream credit.
+The code is [MIT licensed](LICENSE). See [upstream credits](NOTICE.md) for Jake Schincariol’s Instagram Agent workflows and [font sources and licenses](plugins/instagram-agent-codex/skills/lehari-instagram-growth/assets/fonts/SOURCES.md) for the bundled typefaces. The LeHari presets are independently implemented and the sound cues are synthesized by the plugin.

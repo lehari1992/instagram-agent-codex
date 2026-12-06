@@ -1,0 +1,4 @@
+interface:
+  display_name: "Instagram Caption"
+  short_description: "Draft and lint an Instagram caption"
+  default_prompt: "Use $ig-caption to draft and lint a caption for my Reel."

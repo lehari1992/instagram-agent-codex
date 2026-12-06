@@ -1,0 +1,4 @@
+interface:
+  display_name: "Instagram Weekly Plan"
+  short_description: "Plan a week of Instagram content and engagement"
+  default_prompt: "Use $ig-plan to plan next week from the audience and evidence I provided."

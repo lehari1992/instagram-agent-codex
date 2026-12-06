@@ -1,0 +1,13 @@
+interface:
+  display_name: IG Master Plugin - Codex - LeHari
+  short_description: Branded phone Reels and synchronized before/after previews
+  default_prompt: Use $lehari-instagram-growth to set up my brand and edit my uploaded phone video as a Reel.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

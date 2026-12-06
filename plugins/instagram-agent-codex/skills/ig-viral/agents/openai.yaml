@@ -1,0 +1,4 @@
+interface:
+  display_name: "Instagram Reel Research"
+  short_description: "Rank Reel outliers and build a swipe file"
+  default_prompt: "Use $ig-viral to rank the posts in my research table against account medians."

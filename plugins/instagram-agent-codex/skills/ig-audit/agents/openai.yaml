@@ -1,0 +1,4 @@
+interface:
+  display_name: "Instagram Content Audit"
+  short_description: "Interpret Instagram post and Reel insights"
+  default_prompt: "Use $ig-audit to audit the Instagram insights I supplied and show the metrics."

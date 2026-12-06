@@ -1,0 +1,21 @@
+{
+  "name": "Studio North",
+  "niche": "Practical design and business ideas for small studios",
+  "voice": "Direct, warm, and clear, with short captions and occasional dry humor",
+  "language": "English",
+  "colors": {
+    "bg": "#162439",
+    "ink": "#FFF9EF",
+    "accent": "#FF9B62",
+    "muted": "#BCCDE0",
+    "secondary": "#BCE6C1"
+  },
+  "fonts": {
+    "heading": "Anton",
+    "body": "Inter",
+    "caption": "Inter",
+    "serif": "Instrument Serif",
+    "italic": "Playfair Display"
+  },
+  "intensity": "minimal"
+}

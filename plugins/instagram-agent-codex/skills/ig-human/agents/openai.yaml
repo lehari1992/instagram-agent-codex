@@ -1,0 +1,4 @@
+interface:
+  display_name: "Instagram Copy Editor"
+  short_description: "Clean copy and score five style signals"
+  default_prompt: "Use $ig-human to clean up this draft and explain the changes."

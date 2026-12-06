@@ -1,0 +1,38 @@
+{
+  "name": "instagram-agent-codex",
+  "version": "1.5.0",
+  "description": "Edit branded phone Reels with 70 motion presets and 10 sound effects. Compare the original and final edit on one timeline.",
+  "author": {
+    "name": "Haris Memić (Lehari)",
+    "url": "https://github.com/lehari1992"
+  },
+  "homepage": "https://github.com/lehari1992/instagram-agent-codex",
+  "repository": "https://github.com/lehari1992/instagram-agent-codex",
+  "license": "MIT",
+  "keywords": [
+    "codex",
+    "codex-plugin",
+    "agent-skills",
+    "instagram",
+    "reels",
+    "content-creation",
+    "social-media",
+    "content-strategy",
+    "python"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "IG Master Plugin - Codex - LeHari",
+    "shortDescription": "Branded phone Reels, 70 presets, and before/after",
+    "longDescription": "Edit phone footage with captions, 70 presets, and 10 sound effects. Save your brand and review a synchronized original-versus-edited comparison.",
+    "developerName": "Haris Memić (Lehari)",
+    "category": "Productivity",
+    "websiteURL": "https://github.com/lehari1992/instagram-agent-codex",
+    "defaultPrompt": [
+      "Use $lehari-instagram-growth to edit my uploaded video using my brand colors, fonts, and editing style.",
+      "Use ig-reel to score three Reel hooks and time my script.",
+      "Use ig-viral to rank Reels from this research table.",
+      "Use ig-profile to review these Instagram profile screenshots."
+    ]
+  }
+}

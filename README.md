@@ -1,5 +1,7 @@
 # IG Master Plugin - Codex - LeHari
 
+![IG Master Plugin, LeHari for Codex, with film frames and an editing waveform](docs/images/ig-master-cover.jpg)
+
 **Record on your phone, edit in ChatGPT Work, and get back a vertical Reel.** Attach a clip in a supported Work session, describe the edit, and review the finished MP4 in the conversation. The open-source Codex plugin includes **70 visual presets, 10 sound effects, and a brand setup that carries your choices from one edit to the next**.
 
 I’m Haris Memić, an architect and creator based in Shenzhen. I built LeHari for the way I record. I pick up my phone, tell a story, and turn the best part into a Reel. I wanted to direct the edit in plain language and have the result feel like something I would post myself.

@@ -9,6 +9,13 @@ description: >-
 
 # ig-reply
 
+## Studio workflow
+
+For multi-step desktop work or a live view, open or reuse the [local Studio board](../lehari-instagram-growth/references/studio.md) before starting. Follow its reporting procedure throughout. Skip the window on request.
+
+Separate questions, objections, keyword requests and support issues. Draft the smallest helpful answer in the creator’s voice. Check the reward before promising delivery. Hand anonymized recurring questions to planning and count qualified outcomes only with evidence.
+
+
 Use the [shared workflow guidance](../ig-reel/references/workspace.md) for project files, tool access and handoffs. Prepare drafts and optional moderation recommendations from the supplied thread. When a real question warrants a Reel, use formula #16 in the bundled hook library. Keep promised links and private disclosures out of the public reply.
 
 The comment thread under your own post is where reach is decided. Every reply

@@ -1,0 +1,203 @@
+{
+  "as_of": "2026-01-22",
+  "start": "2026-01-26",
+  "min_reach": 500,
+  "samples": [
+    {
+      "account": "@example",
+      "cohort": "IG/Reel/public/EN/30s/72h",
+      "status": "organic",
+      "views": 420,
+      "published": "2026-01-19",
+      "url": "https://example.org/main",
+      "source": "fictional fixture",
+      "captured": "2026-01-22",
+      "pattern": "proof first",
+      "hook": "Two quotes for one order",
+      "proof": "redacted quotes",
+      "recipient": "a first-time importer",
+      "track": "reach",
+      "niche": "direct",
+      "fit": 2,
+      "send": 2,
+      "ease": 1,
+      "baseline": [
+        {
+          "account": "@example",
+          "cohort": "IG/Reel/public/EN/30s/72h",
+          "status": "organic",
+          "views": 70,
+          "published": "2026-01-01",
+          "url": "https://example.org/base0"
+        },
+        {
+          "account": "@example",
+          "cohort": "IG/Reel/public/EN/30s/72h",
+          "status": "organic",
+          "views": 80,
+          "published": "2026-01-02",
+          "url": "https://example.org/base1"
+        },
+        {
+          "account": "@example",
+          "cohort": "IG/Reel/public/EN/30s/72h",
+          "status": "organic",
+          "views": 90,
+          "published": "2026-01-03",
+          "url": "https://example.org/base2"
+        },
+        {
+          "account": "@example",
+          "cohort": "IG/Reel/public/EN/30s/72h",
+          "status": "organic",
+          "views": 100,
+          "published": "2026-01-04",
+          "url": "https://example.org/base3"
+        },
+        {
+          "account": "@example",
+          "cohort": "IG/Reel/public/EN/30s/72h",
+          "status": "organic",
+          "views": 110,
+          "published": "2026-01-05",
+          "url": "https://example.org/base4"
+        },
+        {
+          "account": "@example",
+          "cohort": "IG/Reel/public/EN/30s/72h",
+          "status": "organic",
+          "views": 120,
+          "published": "2026-01-06",
+          "url": "https://example.org/base5"
+        },
+        {
+          "account": "@example",
+          "cohort": "IG/Reel/public/EN/30s/72h",
+          "status": "organic",
+          "views": 130,
+          "published": "2026-01-07",
+          "url": "https://example.org/base6"
+        }
+      ]
+    }
+  ],
+  "results": [
+    {
+      "account": "@owner",
+      "cohort": "IG/Reel/public/EN/30s/72h",
+      "test": "quote-first",
+      "track": "reach",
+      "variable": "opening",
+      "topic": "Compare two supplier quotes",
+      "proof": "redacted quotes",
+      "url": "https://example.org/0A",
+      "pair": "0",
+      "window": "72h",
+      "status": "organic",
+      "variant": "A",
+      "reach": 1000,
+      "shares": 10
+    },
+    {
+      "account": "@owner",
+      "cohort": "IG/Reel/public/EN/30s/72h",
+      "test": "quote-first",
+      "track": "reach",
+      "variable": "opening",
+      "topic": "Compare two supplier quotes",
+      "proof": "redacted quotes",
+      "url": "https://example.org/0B",
+      "pair": "0",
+      "window": "72h",
+      "status": "organic",
+      "variant": "B",
+      "reach": 1000,
+      "shares": 17
+    },
+    {
+      "account": "@owner",
+      "cohort": "IG/Reel/public/EN/30s/72h",
+      "test": "quote-first",
+      "track": "reach",
+      "variable": "opening",
+      "topic": "Compare two supplier quotes",
+      "proof": "redacted quotes",
+      "url": "https://example.org/1A",
+      "pair": "1",
+      "window": "72h",
+      "status": "organic",
+      "variant": "A",
+      "reach": 1000,
+      "shares": 10
+    },
+    {
+      "account": "@owner",
+      "cohort": "IG/Reel/public/EN/30s/72h",
+      "test": "quote-first",
+      "track": "reach",
+      "variable": "opening",
+      "topic": "Compare two supplier quotes",
+      "proof": "redacted quotes",
+      "url": "https://example.org/1B",
+      "pair": "1",
+      "window": "72h",
+      "status": "organic",
+      "variant": "B",
+      "reach": 1000,
+      "shares": 17
+    },
+    {
+      "account": "@owner",
+      "cohort": "IG/Reel/public/EN/30s/72h",
+      "test": "quote-first",
+      "track": "reach",
+      "variable": "opening",
+      "topic": "Compare two supplier quotes",
+      "proof": "redacted quotes",
+      "url": "https://example.org/2A",
+      "pair": "2",
+      "window": "72h",
+      "status": "organic",
+      "variant": "A",
+      "reach": 1000,
+      "shares": 10
+    },
+    {
+      "account": "@owner",
+      "cohort": "IG/Reel/public/EN/30s/72h",
+      "test": "quote-first",
+      "track": "reach",
+      "variable": "opening",
+      "topic": "Compare two supplier quotes",
+      "proof": "redacted quotes",
+      "url": "https://example.org/2B",
+      "pair": "2",
+      "window": "72h",
+      "status": "organic",
+      "variant": "B",
+      "reach": 1000,
+      "shares": 17
+    }
+  ],
+  "ideas": [
+    {
+      "account": "@owner",
+      "cohort": "IG/Reel/public/EN/30s/72h",
+      "test": "quote-first",
+      "track": "reach",
+      "variable": "opening",
+      "topic": "Compare two supplier quotes",
+      "proof": "redacted quotes"
+    },
+    {
+      "account": "@owner",
+      "cohort": "IG/Reel/public/EN/30s/72h",
+      "test": "quote-request",
+      "track": "intent",
+      "variable": "opening",
+      "topic": "What should I ask before ordering?",
+      "proof": "redacted quotes",
+      "keyword": "QUOTE"
+    }
+  ]
+}

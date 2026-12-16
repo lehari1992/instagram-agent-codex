@@ -10,6 +10,13 @@ description: >-
 
 # ig-caption
 
+## Studio workflow
+
+For multi-step desktop work or a live view, open or reuse the [local Studio board](../lehari-instagram-growth/references/studio.md) before starting. Follow its reporting procedure throughout. Skip the window on request.
+
+Carry over the exact payoff and evidence. Match the first line to the first frame. For an intent post verify the deliverable and choose one keyword, then draft the matching reply. For a reach post give a concrete reason to share. Preserve caption text across an opening test.
+
+
 Use the [shared workflow guidance](../ig-reel/references/workspace.md) for project files, tool access and handoffs. Use 125 characters as the original linter's estimated preview. The actual cut varies by device, layouts and line breaks. The linter's CTA and concreteness checks favor English. Manually verify native-language CTAs, search phrases and meaning.
 
 One tool lives in this folder and it runs:

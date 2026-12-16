@@ -10,6 +10,13 @@ description: >-
 
 # ig-profile
 
+## Studio workflow
+
+For multi-step desktop work or a live view, open or reuse the [local Studio board](../lehari-instagram-growth/references/studio.md) before starting. Follow its reporting procedure throughout. Skip the window on request.
+
+Map the profile promise to the leading audience question. Check the first three pins for introduction, proof and how-to. Verify the destination against the promised reward. Propose one profile change and compare visits to follows or verified actions over matched periods.
+
+
 Use the [shared workflow guidance](../ig-reel/references/workspace.md) for project files, tool access and handoffs. Start with the provided screenshot, pasted fields, or accessible public profile. Score only fields you can see. Give a 100-point total only when all 12 criteria can be evaluated. For a partial capture, show points over the verified weights and mark the other criteria unverified. Re-score proposed changes as a projection for those same fields and preserve the observed score.
 
 Almost everybody optimises the wrong thing here. The profile is not a

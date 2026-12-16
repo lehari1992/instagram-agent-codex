@@ -10,6 +10,13 @@ description: >-
 
 # ig-repurpose
 
+## Studio workflow
+
+For multi-step desktop work or a live view, open or reuse the [local Studio board](../lehari-instagram-growth/references/studio.md) before starting. Follow its reporting procedure throughout. Skip the window on request.
+
+Make a source ledger with timestamp, permission, claim and proof. Adapt one verified moment into a Reel, carousel and Story with format-specific openings and one shared topic ID. Preserve the original voice and give each format its own success metric.
+
+
 Use the [shared workflow guidance](../ig-reel/references/workspace.md) for project files, tool access and handoffs. Use Codex's available file, media or browsing capability to read the entire source. Record the timestamp only when it is present in the source or verified against the footage. If the asset is text-only, retain a quote or section reference for each extract.
 
 One good long asset contains four to six posts. Most people extract one and

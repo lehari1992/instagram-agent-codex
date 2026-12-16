@@ -1,9 +1,16 @@
 ---
 name: lehari-instagram-growth
-description: Run a psychology-led Instagram growth workflow in Codex, from an empty Creator or Business profile through Trial Reel research, original scripts, approved publishing, and Insights analysis. Use for phone or desktop Reel editing, brand setup, speech and hook analysis, 70 visual presets, synced sound, kinetic captions, 3D objects, refractive glass, moving gradients, chrome logos, split screens, and Reel experiments.
+description: Use LeHari IG Studio for live progress, four-week planning, research and matched weekly tests. Run a psychology-led Instagram growth workflow in Codex, from an empty Creator or Business profile through Trial Reel research, original scripts, approved publishing, and Insights analysis. Use for phone or desktop Reel editing, brand setup, speech and hook analysis, 70 visual presets, synced sound, kinetic captions, 3D objects, refractive glass, moving gradients, chrome logos, split screens, and Reel experiments.
 ---
 
 # IG Master Plugin - Codex - LeHari
+
+## Studio workflow
+
+For multi-step desktop work or a live view, open or reuse the [local Studio board](references/studio.md) before starting. Follow its reporting procedure throughout. Skip the window on request.
+
+Route research, creative work and weekly review through one account session. Use studio.py with normalized cycle data for parallel ranking and audit followed by planning. For creative work use live.py and wrap editor commands. Keep original media, drafts, measured outcomes and recommendations separate. Check each handoff before marking it done.
+
 
 Keep each account in its own project. Ask for the exact handle and confirm the account before any publishing activity. Use `python3` with [the Instagram CLI](scripts/instagram_growth.py). Resolve its path relative to this skill and run it from the creator's project. For footage editing, use [the Reel studio](scripts/reel_studio.py). For command examples and file formats, read [the operating guide](references/operations.md).
 

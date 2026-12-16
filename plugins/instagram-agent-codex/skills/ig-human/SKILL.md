@@ -11,6 +11,13 @@ description: >-
 
 # ig-human
 
+## Studio workflow
+
+For multi-step desktop work or a live view, open or reuse the [local Studio board](../lehari-instagram-growth/references/studio.md) before starting. Follow its reporting procedure throughout. Skip the window on request.
+
+Read the script aloud against supplied speech samples. Preserve dialect, facts, numbers, attribution, one keyword and the timing of proof. Replace generic claims with a real moment or mark missing proof. For paired tests show the changed lines and keep the control untouched.
+
+
 The scoring language and lexicon are English. For other languages, perform a native-language edit and preserve the original language, idioms, emoji graphemes and required Unicode formatting. Apply any automatic changes selectively after reading the diff. For very short copy the panel often reports insufficient evidence and the overall verdict may stay at REVIEW. Don't lengthen a good reply for a heuristic.
 
 Two tools live in this folder and they both actually run. Use them. Do not

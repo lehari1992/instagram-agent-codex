@@ -8,6 +8,19 @@ I’m Haris Memić, an architect and creator based in Shenzhen. I built LeHari f
 
 [Phone quick start](#edit-from-your-phone) · [Brand setup](#set-up-your-brand) · [Presets and sound](#presets-and-sound) · [Install](#install)
 
+## Live Studio · 1.6.0
+
+Ask **“Open LeHari IG Studio, show progress, review my Reels and plan the next four weeks.”** All 14 workflows share a local activity board. On desktop the default browser can open a tab or window. Short jobs support **Replay log**. The board shows reported milestones and local subprocess outcomes. It cannot inspect private Codex internals or unrelated sessions. For an inline run say “no window”.
+
+Try the offline demo from the repository root with Python 3.10+ on a desktop. The supplied numbers are fictional.
+
+```sh
+S=plugins/instagram-agent-codex/skills/lehari-instagram-growth
+python3 "$S/scripts/studio.py" "$S/assets/cycle.example.json" --title "LeHari IG · Demo"
+```
+
+Replace the sample with your JSON for real work. Ranking and review run concurrently before calendar generation. Look in the printed folder for index.html, rank.json, review.json and plan.json. Keep the folder private. Use --quiet on a server. The [Studio guide](plugins/instagram-agent-codex/skills/lehari-instagram-growth/references/studio.md) covers evidence checks, input fields, activity reporting and weekly decisions. The batch uses supplied observations and ideas. It does not publish, fetch private metrics or require a paid data provider.
+
 ## Edit from your phone
 
 1. Open **ChatGPT → Work** and start a conversation with **IG Master Plugin - Codex - LeHari** available. The skill needs the actual video file in its editing environment.

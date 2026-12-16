@@ -11,6 +11,13 @@ description: >-
 
 # ig-reel
 
+## Studio workflow
+
+For multi-step desktop work or a live view, open or reuse the [local Studio board](../lehari-instagram-growth/references/studio.md) before starting. Follow its reporting procedure throughout. Skip the window on request.
+
+For a reference, log timecodes for first image, spoken hook, overlay, cuts, sound, proof and payoff. Flag missing audio or imagery. Create an original A/B take changing only opening or body. Lock the other beats, duration, CTA and proof. Specify a recording list and the primary metric.
+
+
 Use the [shared workflow guidance](./references/workspace.md) for project files, tool access and handoffs. Use a file with one spoken beat per line. Score the final hook and re-time after copy editing. The hooks and local language-dependent scores are tuned to English. Use the formula shapes in the user's chosen language and review natural phrasing and stakes manually. For scripts in languages commonly written without spaces, use a timed read or observed clip timings.
 
 Turns one raw idea into a Reel that somebody finishes.

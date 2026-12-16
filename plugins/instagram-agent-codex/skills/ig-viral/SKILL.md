@@ -12,6 +12,13 @@ description: >-
 
 # ig-viral
 
+## Studio workflow
+
+For multi-step desktop work or a live view, open or reuse the [local Studio board](../lehari-instagram-growth/references/studio.md) before starting. Follow its reporting procedure throughout. Skip the window on request.
+
+Build separate direct and adjacent samples. Check dates, paid and pinned status, visibility and source. For qualified rankings use cycle.py rank, including seven earlier matched posts. Keep informal swipe discoveries separate. Return up to three usable patterns, why someone would send each and the original proof needed to film it.
+
+
 Use the [shared workflow guidance](../ig-reel/references/workspace.md) for project files, tool access and handoffs. Use public browsing or user-supplied screenshots, links, exports or TSV. Record the platform, capture date and source URL where available. Keep Instagram and YouTube samples separate. If counts or hooks are hidden, record the gaps and use the supplied data. The ratio is views divided by an observed account median. A follower-count ratio is a separate fallback and should never be compared with median-based outliers.
 
 The research skill. Everything else in this pack writes; this one goes and

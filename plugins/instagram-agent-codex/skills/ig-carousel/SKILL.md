@@ -9,6 +9,13 @@ description: >-
 
 # ig-carousel
 
+## Studio workflow
+
+For multi-step desktop work or a live view, open or reuse the [local Studio board](../lehari-instagram-growth/references/studio.md) before starting. Follow its reporting procedure throughout. Skip the window on request.
+
+Turn one observed question into an original cover, a proof slide, a useful sequence and one closing action. Include slide-level source and crop notes outside the artwork. Preserve the source ID. Check mobile readability and record saves or qualified actions separately from Reel views.
+
+
 Use the [shared workflow guidance](../ig-reel/references/workspace.md) for project files, tool access and handoffs. Use 1080 by 1350 output for this workflow. Check every slide at phone scale, verify text fits and include appropriate alt text. Use the user's brand and media when available. With an approved design and a local Chromium browser, build one HTML page per slide and use the included renderer. See [rendering](./references/rendering.md).
 
 Carousels are the highest-dwell format on the grid, because a swipe is an

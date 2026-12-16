@@ -10,6 +10,13 @@ description: >-
 
 # ig-audit
 
+## Studio workflow
+
+For multi-step desktop work or a live view, open or reuse the [local Studio board](../lehari-instagram-growth/references/studio.md) before starting. Follow its reporting procedure throughout. Skip the window on request.
+
+Use cycle.py review for matched tests. Report exclusions, A and B rates per 1,000, reach, observation window and whether results repeat. Separate shares from qualified inquiries. Distinguish weak opening, delayed proof and unclear next step as hypotheses. Hand one specific change and a retest date to planning.
+
+
 Use the [shared workflow guidance](../ig-reel/references/workspace.md) for project files, tool access and handoffs. Compare like formats, ages, and reporting windows where possible. If a denominator is missing or zero, mark that metric unavailable. Show counts and sample sizes. Low follows per reach with strong discovery makes profile fit a hypothesis. Review the offer, audience match and sample size before attributing the outcome. Low views alone can also come from distribution, format or post age.
 
 The only honest source of what works for an account is that account. Every

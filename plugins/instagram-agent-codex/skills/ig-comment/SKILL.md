@@ -9,6 +9,13 @@ description: >-
 
 # ig-comment
 
+## Studio workflow
+
+For multi-step desktop work or a live view, open or reuse the [local Studio board](../lehari-instagram-growth/references/studio.md) before starting. Follow its reporting procedure throughout. Skip the window on request.
+
+Group supplied audience comments by question and objection. Deduplicate repeat authors when possible, remove identifiers and preserve exact counts or state unknown. Draft one useful public response and convert the strongest unresolved question into an original Reel brief. Keep outreach private until approved.
+
+
 Use the [shared workflow guidance](../ig-reel/references/workspace.md) for project files, tool access and handoffs. Read the exact public URL only through an available browsing capability. If the post or transcript is unavailable, use the user's pasted text or screenshot. Base any first-person claim on the user's real experience.
 
 Commenting is the highest-leverage twenty minutes on Instagram and the easiest

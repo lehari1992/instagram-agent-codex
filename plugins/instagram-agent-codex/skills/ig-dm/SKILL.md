@@ -10,6 +10,13 @@ description: >-
 
 # ig-dm
 
+## Studio workflow
+
+For multi-step desktop work or a live view, open or reuse the [local Studio board](../lehari-instagram-growth/references/studio.md) before starting. Follow its reporting procedure throughout. Skip the window on request.
+
+Confirm the exact promised resource and keyword. Draft a short delivery message and at most one relevant qualifying question. Distinguish a request, delivery, qualified inquiry and verified purchase. Never count a draft as sent or a keyword as revenue. Keep private data out of the session log.
+
+
 Use the [shared workflow guidance](../ig-reel/references/workspace.md) for project files, tool access and handoffs. Draft copy from the supplied trigger. Treat +4 and +10 as suggested follow-up days. A keyword flow the user already operates can use the resulting copy. Keep names, claims and links grounded in the conversation.
 
 Instagram DMs are the only place on the platform where money actually changes

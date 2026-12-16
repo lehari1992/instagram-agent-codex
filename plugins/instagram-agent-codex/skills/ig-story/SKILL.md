@@ -10,6 +10,13 @@ description: >-
 
 # ig-story
 
+## Studio workflow
+
+For multi-step desktop work or a live view, open or reuse the [local Studio board](../lehari-instagram-growth/references/studio.md) before starting. Follow its reporting procedure throughout. Skip the window on request.
+
+Sequence one recognizable question, a proof frame and one poll or action. Leave room for the native sticker. Record votes separately from confirmed buyer inquiries. Turn the most useful response into a follow-up script and preserve anonymity.
+
+
 Use the [shared workflow guidance](../ig-reel/references/workspace.md) for project files, tool access and handoffs. Use a sticker the account actually has in its editor. Treat frame count, ask placement and safe areas as production defaults. Include spoken, visual and sticker copy for each frame and one concrete response plan.
 
 Stories are not a smaller feed. The feed is how strangers find you. Stories are

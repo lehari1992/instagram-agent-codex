@@ -9,6 +9,13 @@ description: >-
 
 # ig-plan
 
+## Studio workflow
+
+For multi-step desktop work or a live view, open or reuse the [local Studio board](../lehari-instagram-growth/references/studio.md) before starting. Follow its reporting procedure throughout. Skip the window on request.
+
+Use cycle.py plan with ordered ideas and matching review data. Keep published slots intact. Plan four weeks of provisional shoots with proof, audience, track, variable, owner and review checkpoints. Revisit each week and show which future slot changed and why. Leave gaps for missing footage.
+
+
 Use the [shared workflow guidance](../ig-reel/references/workspace.md) for project files, tool access and handoffs. Use audience Insights or posting history when provided. Treat posting cadence, suggested hours and the engagement mix as planning defaults. A plan should fit production capacity and the audience's timezone.
 
 The control room. Everything else in this pack executes; this decides what gets

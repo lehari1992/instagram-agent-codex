@@ -1,7 +1,7 @@
 {
   "name": "instagram-agent-codex",
-  "version": "1.6.0",
-  "description": "Track Instagram work locally, rank references, review experiments and plan four weeks. Edit branded Reels with 70 presets and 10 sound effects.",
+  "version": "1.7.0",
+  "description": "Explore competitors, plan daily shoots, track referrals and review experiments. Edit branded Reels with 70 presets and 10 sound effects.",
   "author": {
     "name": "Haris Memić (Lehari)",
     "url": "https://github.com/lehari1992"
@@ -23,15 +23,15 @@
   "skills": "./skills/",
   "interface": {
     "displayName": "IG Master Plugin - Codex - LeHari",
-    "shortDescription": "Live Studio, Reel editing and weekly experiments",
-    "longDescription": "Track Instagram work locally, rank references, review experiments and plan four weeks. Edit branded Reels with 70 presets and 10 sound effects.",
+    "shortDescription": "LeHari IG 1.7 · Viral Radar, Insights and editing",
+    "longDescription": "Explore competitors, plan daily shoots, track referrals and review experiments. Edit branded Reels with 70 presets and 10 sound effects.",
     "developerName": "Haris Memić (Lehari)",
     "category": "Productivity",
     "websiteURL": "https://github.com/lehari1992/instagram-agent-codex",
     "defaultPrompt": [
       "Use $lehari-instagram-growth to edit my uploaded video using my brand colors, fonts, and editing style.",
       "Use ig-reel to score three Reel hooks and time my script.",
-      "Use $lehari-instagram-growth to open Live Studio, rank my examples and plan four weeks.",
+      "Use $lehari-instagram-growth to open LeHari IG 1.7, review competitors and tell me what to film today.",
       "Use ig-profile to review these Instagram profile screenshots."
     ]
   }

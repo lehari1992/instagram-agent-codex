@@ -1,11 +1,17 @@
 ---
 name: lehari-instagram-growth
-description: Use LeHari IG Studio for live progress, four-week planning, research and matched weekly tests. Run a psychology-led Instagram growth workflow in Codex, from an empty Creator or Business profile through Trial Reel research, original scripts, approved publishing, and Insights analysis. Use for phone or desktop Reel editing, brand setup, speech and hook analysis, 70 visual presets, synced sound, kinetic captions, 3D objects, refractive glass, moving gradients, chrome logos, split screens, and Reel experiments.
+description: Use LeHari IG 1.7 for competitor research, Viral Radar, what to film today, conversion tracking, live progress, four-week planning, research and matched weekly tests. Run a psychology-led Instagram growth workflow in Codex, from an empty Creator or Business profile through Trial Reel research, original scripts, approved publishing, and Insights analysis. Use for phone or desktop Reel editing, brand setup, speech and hook analysis, 70 visual presets, synced sound, kinetic captions, 3D objects, refractive glass, moving gradients, chrome logos, split screens, and Reel experiments.
 ---
 
 # IG Master Plugin - Codex - LeHari
 
+## LeHari IG 1.7
+
+When invoked alone, for strategy or for daily research, start with [the five-tab workflow](references/radar.md). Use the current account project. Present the interactive report in the conversation when supported, then one specific shoot, evidence and limitations in the user’s language. A bare invocation authorizes a read-only review of the configured account. If the account or niche is unknown, collect them first. For other tasks keep the existing specialized routes.
+
 ## Studio workflow
+
+For private Insights and interactive progress in this project, follow [the read-only panel workflow](references/insights-panel.md). Prefer the in-chat view over opening a browser.
 
 For multi-step desktop work or a live view, open or reuse the [local Studio board](references/studio.md) before starting. Follow its reporting procedure throughout. Skip the window on request.
 

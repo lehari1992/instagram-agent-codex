@@ -1,4 +1,4 @@
-# LeHari IG Studio 1.6
+# LeHari IG Studio 1.7
 
 ## Run a visible session
 

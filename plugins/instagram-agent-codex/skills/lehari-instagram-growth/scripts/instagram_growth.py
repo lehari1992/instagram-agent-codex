@@ -6,6 +6,8 @@ import json
 import math
 import os
 import re
+import socket
+import ssl
 import sqlite3
 import sys
 import tempfile
@@ -16,7 +18,7 @@ from pathlib import Path
 from statistics import median
 from urllib.error import HTTPError, URLError
 from urllib.parse import urlencode, urlsplit
-from urllib.request import HTTPRedirectHandler, Request, build_opener
+from urllib.request import HTTPRedirectHandler, HTTPSHandler, Request, build_opener
 
 DAY = 86_400
 WINDOWS = {24: 30, 72: 84, 168: 192}
@@ -32,10 +34,10 @@ class GrowthError(Exception):
 
 
 class MetaError(GrowthError):
-    def __init__(self, status=None, code=None, subcode=None):
+    def __init__(self, status=None, code=None, subcode=None, *, reason=None):
         self.status = status
         self.code = code
-        super().__init__(
+        super().__init__(reason or
             f"Meta request failed (HTTP {status or 'unknown'}, code {code or '-'}, "
             f"subcode {subcode or '-'})."
         )
@@ -80,7 +82,38 @@ def number(value):
     return None
 
 
+def verified_tls():
+    ctx = ssl.create_default_context()
+    if (sys.platform == 'darwin' and not ctx.cert_store_stats()['x509_ca']
+            and not os.environ.get('SSL_CERT_FILE') and not os.environ.get('SSL_CERT_DIR')):
+        if Path('/etc/ssl/cert.pem').is_file():
+            ctx.load_verify_locations(cafile='/etc/ssl/cert.pem')
+        else:
+            try:
+                import certifi
+            except ImportError:
+                raise GrowthError('Python nema dostupne CA sertifikate.') from None
+            ctx.load_verify_locations(cafile=certifi.where())
+    return ctx
+
+
+def network_message(exc):
+    cause = getattr(exc, 'reason', exc)
+    if isinstance(cause, ssl.SSLCertVerificationError):
+        return 'Meta: provjera TLS sertifikata nije uspjela. Veza je zaustavljena.'
+    if isinstance(cause, ssl.SSLError):
+        return 'Meta: TLS veza nije uspostavljena.'
+    if isinstance(cause, socket.gaierror):
+        return 'Meta: DNS ne može da pronađe adresu servera.'
+    if isinstance(cause, TimeoutError):
+        return 'Meta: isteklo je vrijeme za odgovor. Provjeri mrežnu vezu ili VPN.'
+    if isinstance(cause, ValueError):
+        return 'Meta: odgovor nije ispravan JSON.'
+    return 'Meta: mrežna veza nije uspjela. Provjeri mrežu ili VPN.'
+
+
 class Meta:
+    graph_host = "https://graph.instagram.com"
     def __init__(self, token):
         if not token or any(ch.isspace() for ch in token):
             raise GrowthError("Set a valid Instagram User access token.")
@@ -88,11 +121,11 @@ class Meta:
         self.version = os.environ.get("IG_GRAPH_VERSION", "v27.0")
         if not re.fullmatch(r"v[0-9]+\.[0-9]+", self.version):
             raise GrowthError("IG_GRAPH_VERSION must look like v27.0.")
-        self.opener = build_opener(NoRedirect())
+        self.opener = build_opener(NoRedirect(), HTTPSHandler(context=verified_tls()))
 
     def request(self, path, params=None, body=None, versioned=True):
         version = "/" + self.version if versioned else ""
-        url = "https://graph.instagram.com" + version + "/" + path
+        url = self.graph_host + version + "/" + path
         if params:
             url += "?" + urlencode(params)
         request = Request(url, headers={"Authorization": f"Bearer {self.token}"})
@@ -100,8 +133,15 @@ class Meta:
             request.add_header("Content-Type", "application/json")
             request.data = json_string(body).encode("utf-8")
         try:
-            with self.opener.open(request, timeout=25) as response:
-                payload = json.load(response)
+            for attempt in range(2):
+                try:
+                    with self.opener.open(request, timeout=25) as response:
+                        payload = json.load(response)
+                    break
+                except (URLError, OSError) as exc:
+                    if attempt or body is not None or not isinstance(
+                            getattr(exc, 'reason', exc), (TimeoutError, ConnectionResetError)):
+                        raise
         except HTTPError as error:
             with error:
                 try:
@@ -111,8 +151,8 @@ class Meta:
             if not isinstance(detail, dict):
                 detail = {}
             raise MetaError(error.code, number(detail.get("code")), number(detail.get("error_subcode"))) from None
-        except (URLError, OSError, ValueError):
-            raise MetaError() from None
+        except (URLError, OSError, ValueError) as exc:
+            raise MetaError(reason=network_message(exc)) from None
         if not isinstance(payload, dict):
             raise MetaError()
         return payload

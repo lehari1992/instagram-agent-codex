@@ -1,6 +1,36 @@
-# IG Master Plugin - Codex - LeHari
+# LeHari IG 1.7.0 · Instagram Studio for ChatGPT Work and Codex
 
 ![IG Master Plugin, LeHari for Codex, with film frames and an editing waveform](docs/images/ig-master-cover.jpg)
+
+[Download the complete ZIP](https://github.com/lehari1992/instagram-agent-codex/archive/refs/heads/main.zip) · [Install](#install) · [Dashboard guide](plugins/instagram-agent-codex/skills/lehari-instagram-growth/references/radar.md)
+
+**Šta da snimim danas?** Preuzmi ZIP, raspakuj ga i otvori projekat u Codexu ili instaliraj dodatak po uputstvu ispod. Za ChatGPT Work sa uvozom pojedinačnih vještina koristi folder plugins/instagram-agent-codex/skills/lehari-instagram-growth sa SKILL.md i svim podfolderima. Otvaranje ZIP-a u običnom razgovoru samo po sebi ne instalira dodatak.
+
+> Moj profil je @____. Bavim se ____. Želim više ____. Otvori LeHari IG, pronađi direktne i srodne profile, provjeri šta im prolazi i predloži mi jedan Reel za danas. Pokaži izvore, tri uvoda, kadrove, cijelu skriptu i šta da mjerim poslije 72 sata. Ne objavljuj ništa.
+
+## Five views in 1.7
+
+| Tab | What you get |
+| --- | --- |
+| Overview | Owner metrics, median, 10× target, share rate, watch time and skip rate where available |
+| Competitors | Up to 50 handles, Meta Business Discovery or authorized imports, timestamps and coverage |
+| Viral Radar | 3× / 5× / 10× filters against seven prior Reels per creator. Views and likes plus comments stay separate. Caption patterns need three authors. |
+| What to Film Today | Ranked original ideas, proof checklist, script, source links and keyword gaps in the observed sample |
+| Experiments | Matched A/B pairs, attributed inquiries, sales and measured retention from supplied records |
+
+The live board shows actual reported steps and subprocesses. The portable report replays its log. ChatGPT can prepare ideas and render a report where execution and visuals are available. Local history updates rankings using labeled Reel outcomes. No separate paid analytics service, Virlo key or publishing access required. ChatGPT features, Meta permissions and device requirements vary. No promise of reach or sales.
+
+Run from a private project, using an absolute path to the installed package in S. Python 3.10+ standard library is sufficient for analytics.
+
+```sh
+S=/path/to/lehari-instagram-growth
+python3 "$S/scripts/radar.py" --username yourhandle
+# Optional, after setting up your own Meta app and professional account
+python3 "$S/scripts/insights_panel.py" --username yourhandle --connect
+python3 "$S/scripts/daily.py" --username yourhandle
+```
+
+Follow the dashboard guide to create strategy.json, link outcomes and import public view counts. Business Discovery depends on account access and may omit views. The daily command runs once per invocation. Schedule it on your own device for recurring refreshes. A separate ChatGPT task can review the results when it has access. Never send access tokens in a chat. Keep the generated instagram-workspace private.
 
 **Record on your phone, edit in ChatGPT Work, and get back a vertical Reel.** Attach a clip in a supported Work session, describe the edit, and review the finished MP4 in the conversation. The open-source Codex plugin includes **70 visual presets, 10 sound effects, and a brand setup that carries your choices from one edit to the next**.
 
@@ -8,7 +38,7 @@ I’m Haris Memić, an architect and creator based in Shenzhen. I built LeHari f
 
 [Phone quick start](#edit-from-your-phone) · [Brand setup](#set-up-your-brand) · [Presets and sound](#presets-and-sound) · [Install](#install)
 
-## Live Studio · 1.6.0
+## Live Studio
 
 Ask **“Open LeHari IG Studio, show progress, review my Reels and plan the next four weeks.”** All 14 workflows share a local activity board. On desktop the default browser can open a tab or window. Short jobs support **Replay log**. The board shows reported milestones and local subprocess outcomes. It cannot inspect private Codex internals or unrelated sessions. For an inline run say “no window”.
 

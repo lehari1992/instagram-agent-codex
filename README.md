@@ -2,9 +2,9 @@
 
 ![IG Master Plugin, LeHari for Codex, with film frames and an editing waveform](docs/images/ig-master-cover.jpg)
 
-[Download the complete ZIP](https://github.com/lehari1992/instagram-agent-codex/archive/refs/heads/main.zip) · [Install](#install) · [Dashboard guide](plugins/instagram-agent-codex/skills/lehari-instagram-growth/references/radar.md)
+[ChatGPT Work · LeHari IG 1.7 ZIP](https://raw.githubusercontent.com/lehari1992/instagram-agent-codex/main/downloads/LeHari-IG-ChatGPT-1.7.zip) · [Download the complete ZIP](https://github.com/lehari1992/instagram-agent-codex/archive/refs/heads/main.zip) · [Install](#install) · [Dashboard guide](plugins/instagram-agent-codex/skills/lehari-instagram-growth/references/radar.md)
 
-**Šta da snimim danas?** Preuzmi ZIP, raspakuj ga i otvori projekat u Codexu ili instaliraj dodatak po uputstvu ispod. Za ChatGPT Work sa uvozom pojedinačnih vještina koristi folder plugins/instagram-agent-codex/skills/lehari-instagram-growth sa SKILL.md i svim podfolderima. Otvaranje ZIP-a u običnom razgovoru samo po sebi ne instalira dodatak.
+**Šta da snimim danas?** Preuzmi ZIP, raspakuj ga i otvori projekat u Codexu ili instaliraj dodatak po uputstvu ispod. Za ChatGPT Work sa uvozom pojedinačnih vještina koristi prvi ZIP direktno kroz opciju za uvoz, bez raspakivanja. Nakon uvoza pozovi @lehari-ig. Otvaranje ZIP-a u običnom razgovoru samo po sebi ne instalira dodatak.
 
 > Moj profil je @____. Bavim se ____. Želim više ____. Otvori LeHari IG, pronađi direktne i srodne profile, provjeri šta im prolazi i predloži mi jedan Reel za danas. Pokaži izvore, tri uvoda, kadrove, cijelu skriptu i šta da mjerim poslije 72 sata. Ne objavljuj ništa.
 

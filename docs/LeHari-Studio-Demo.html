@@ -1,0 +1,69 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file: 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>LeHari IG • Studio</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#10121a;color:#f7f8ff;font:15px system-ui;--lime:#c3fc71;--line:#333643;--dim:#a5aac0}
+main{margin:auto;max-width:1250px;padding:4vw}header,section,.row{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{padding-bottom:22px;border-bottom:1px solid var(--line)}b{letter-spacing:-1px;font-size:22px}b i{background:var(--lime);color:#10121a;padding:4px 8px;border-radius:9px;font-style:normal}
+small,time,label,button{font:12px ui-monospace,monospace;letter-spacing:1px;color:var(--dim)}button{background:#202434;border:1px solid var(--line);padding:10px;border-radius:9px;cursor:pointer;color:white}
+h1{font-size:clamp(30px,4vw,62px);letter-spacing:-.05em;line-height:1.07;margin:14px 0}section{padding:36px 0}#hero{position:relative;flex:none;width:135px;aspect-ratio:1;display:grid;place-content:center;text-align:center;background:radial-gradient(circle,#161a24 62%,transparent 63%),conic-gradient(var(--lime) var(--pct,0%),#313546 0);border-radius:100%}
+#hero strong{font:500 32px system-ui}article,aside{background:#191c28;border:1px solid var(--line);border-radius:20px;padding:22px;min-width:0}#grid{display:grid;grid-template-columns:1.6fr 1fr;gap:22px;align-items:start}
+h2{margin:0 0 20px;font-size:18px;letter-spacing:-.5px}.task{position:relative;padding:18px 15px;margin-top:10px;background:#222635;border-radius:12px;overflow:hidden}.task.running:after{content:'';position:absolute;bottom:0;left:0;height:2px;width:42%;background:linear-gradient(90deg,transparent,#b49aff,transparent);animation:scan 2s infinite linear}
+@keyframes scan{from{transform:translateX(-100%)}to{transform:translateX(250%)}}
+.running{--tone:#bdabff}.done{--tone:var(--lime)}.failed{--tone:#ff8999}.blocked{--tone:#ffd183}.queued{--tone:#afb6c6}
+em{font:12px ui-monospace,monospace;color:var(--tone);text-transform:uppercase;white-space:nowrap}em:before{content:'● ';font-size:10px}
+p{color:#c1c6d6;margin:7px 0;line-height:1.5}#log{max-height:540px;overflow:auto}.line{border-top:1px solid var(--line);padding:14px 0}.line time{float:right}footer{margin:24px 0;color:var(--dim);font-size:13px}div,h1,p,strong{overflow-wrap:anywhere}
+@media(max-width:760px){#grid{grid-template-columns:1fr}#hero{width:90px}#hero strong{font-size:23px}article,aside{padding:12px}header small{display:none}}
+@media(prefers-reduced-motion:reduce){.task.running:after{animation:none}}
+</style>
+<main><header><b><i>LH</i> LeHari IG</b><small>STUDIO &nbsp; / &nbsp; 01</small><div><button id="replay" hidden>Replay log</button> <button id="pause">Pause updates</button></div></header>
+<section><div><em id="status">Loading</em><h1 id="title">Studio</h1><p id="message"></p><small id="age"></small></div><div id="hero"><strong id="count"></strong><label>DONE</label></div></section>
+<div id="grid"><article><div class="row"><h2>Workstream</h2><small id="active"></small></div><div id="tasks"></div></article><aside><h2>Activity</h2><div id="log" aria-live="polite"></div></aside></div>
+<footer>Recorded demo · Fictional inputs · Skills report milestones manually. Processes report exit codes. Counts reflect logged tasks only.</footer></main>
+<script>
+const el=id=>document.getElementById(id), add=(parent,tag,value,css='')=>{let n=document.createElement(tag);n.textContent=value;n.className=css;parent.append(n);return n}
+let paused=false,last=0,total=0,finished=false,busy=false
+function tick(){if(last)el('age').textContent='LAST EVENT · '+Math.max(0,Math.floor((Date.now()-last)/1000))+'s ago'}
+window.receive=rows=>{
+ if(!rows.length||paused)return
+ last=rows.at(-1).at;tick()
+ if(total===rows.length)return
+ total=rows.length
+ let session=rows.filter(r=>r.kind==='session').at(-1),items=[...new Map(rows.filter(r=>r.kind!=='session').map(r=>[JSON.stringify([r.task,r.actor,r.kind]),r])).values()]
+ finished=session.state==='done'||session.state==='failed'
+ if(finished){
+  el('replay').hidden=false;el('pause').hidden=true
+  el('replay').onclick=()=>{
+    el('replay').disabled=true;paused=true;let n=1
+    let timer=setInterval(()=>{
+     paused=false;total=0;window.receive(rows.slice(0,n));paused=true
+     if(n++===rows.length){clearInterval(timer);paused=false;el('replay').disabled=false}
+     else el('status').textContent='Replay · '+el('status').textContent
+    },Math.min(680,18000/rows.length))
+  }
+ }
+ el('title').textContent=session.task;el('status').className=session.state;el('status').textContent=session.state
+ el('message').textContent=session.note
+ let done=items.filter(i=>i.state==='done').length
+ el('count').textContent=done+'/'+items.length;el('hero').style.setProperty('--pct',100*done/(items.length||1)+'%')
+ el('active').textContent=items.filter(i=>i.state==='running').length+' RUNNING'
+ el('tasks').replaceChildren();el('log').replaceChildren()
+ if(!items.length)add(el('tasks'),'p','Waiting for the first milestone…')
+ for(let r of items){
+ let t=add(el('tasks'),'div','','task '+r.state),h=add(t,'div','','row')
+ add(h,'strong',r.task);add(h,'em',r.state);add(t,'p',r.note);add(t,'small',r.actor+' / '+r.kind)
+ }
+ for(let r of rows.slice(-80).reverse()){
+ let t=add(el('log'),'div','','line '+r.state)
+ add(t,'time',new Date(r.at).toLocaleTimeString());add(t,'em',r.state);add(t,'p',r.task+' · '+r.actor);add(t,'small',r.note)
+ }
+}
+function poll(){
+ if(paused||finished||busy)return
+ let s=document.createElement('script');busy=true;s.src='./feed.js?v='+Date.now()
+ s.onload=()=>{busy=false;s.remove()};s.onerror=()=>{s.onload();el('age').textContent='Feed unavailable · retrying'};document.head.append(s)
+}
+el('pause').onclick=()=>{paused=!paused;el('pause').textContent=paused?'Resume updates':'Pause updates';poll()}
+window.receive([{"task": "LeHari IG \u00b7 Demo", "state": "running", "note": "Session opened", "actor": "Codex", "kind": "session", "at": 1797399907978}, {"task": "ig-viral", "state": "queued", "note": "Ready", "actor": "Python", "kind": "process", "at": 1797399908094}, {"task": "ig-audit", "state": "queued", "note": "Ready", "actor": "Python", "kind": "process", "at": 1797399908095}, {"task": "ig-plan", "state": "queued", "note": "Ready", "actor": "Python", "kind": "process", "at": 1797399908096}, {"task": "ig-viral", "state": "running", "note": "Rank", "actor": "Python", "kind": "process", "at": 1797399908096}, {"task": "ig-audit", "state": "running", "note": "Review", "actor": "Python", "kind": "process", "at": 1797399908096}, {"task": "ig-viral", "state": "done", "note": "1 eligible \u00b7 0 excluded \u00b7 rank.json", "actor": "Python", "kind": "process", "at": 1797399908144}, {"task": "ig-audit", "state": "done", "note": "1 comparisons \u00b7 0 excluded \u00b7 review.json", "actor": "Python", "kind": "process", "at": 1797399908144}, {"task": "ig-plan", "state": "running", "note": "Plan", "actor": "Python", "kind": "process", "at": 1797399908146}, {"task": "ig-plan", "state": "done", "note": "2 planned \u00b7 18 open \u00b7 plan.json", "actor": "Python", "kind": "process", "at": 1797399908193}, {"task": "LeHari IG \u00b7 Demo", "state": "done", "note": "Demo · Sample reports in the original run folder", "actor": "Codex", "kind": "session", "at": 1797399908194}]);
+el('replay').click()
+</script></html>

@@ -12,6 +12,8 @@ I’m Haris Memić, an architect and creator based in Shenzhen. I built LeHari f
 
 Ask **“Open LeHari IG Studio, show progress, review my Reels and plan the next four weeks.”** All 14 workflows share a local activity board. On desktop the default browser can open a tab or window. Short jobs support **Replay log**. The board shows reported milestones and local subprocess outcomes. It cannot inspect private Codex internals or unrelated sessions. For an inline run say “no window”.
 
+Download [LeHari-Studio-Demo.html](docs/LeHari-Studio-Demo.html) and open it locally to replay a recorded run without Python. GitHub displays the source by default.
+
 Try the offline demo from the repository root with Python 3.10+ on a desktop. The supplied numbers are fictional.
 
 ```sh

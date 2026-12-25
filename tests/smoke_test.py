@@ -18,7 +18,7 @@ SKILLS = PLUGIN / "skills"
 NAMES = {
     "ig-audit", "ig-caption", "ig-carousel", "ig-comment", "ig-dm", "ig-human",
     "ig-plan", "ig-profile", "ig-reel", "ig-reply", "ig-repurpose", "ig-story", "ig-viral",
-    "lehari-instagram-growth",
+    "lehari-instagram-growth", "lehari-content-principles",
 }
 sys.dont_write_bytecode = True
 

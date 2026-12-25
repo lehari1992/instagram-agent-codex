@@ -1,4 +1,4 @@
-# LeHari IG 1.7.0 · Instagram Studio for ChatGPT Work and Codex
+# LeHari IG 1.7.1 · Instagram Studio for ChatGPT Work and Codex
 
 ![IG Master Plugin, LeHari for Codex, with film frames and an editing waveform](docs/images/ig-master-cover.jpg)
 
@@ -7,6 +7,23 @@
 **Šta da snimim danas?** Preuzmi ZIP, raspakuj ga i otvori projekat u Codexu ili instaliraj dodatak po uputstvu ispod. Za ChatGPT Work sa uvozom pojedinačnih vještina koristi prvi ZIP direktno kroz opciju za uvoz, bez raspakivanja. Nakon uvoza pozovi @lehari-ig. Otvaranje ZIP-a u običnom razgovoru samo po sebi ne instalira dodatak.
 
 > Moj profil je @____. Bavim se ____. Želim više ____. Otvori LeHari IG, pronađi direktne i srodne profile, provjeri šta im prolazi i predloži mi jedan Reel za danas. Pokaži izvore, tri uvoda, kadrove, cijelu skriptu i šta da mjerim poslije 72 sata. Ne objavljuj ništa.
+
+## New in 1.7.1 · Content writing
+
+LeHari IG now has a dedicated **Content Principles** companion, based on the
+independent [skill by Remy Gaskell](https://github.com/aiwithremy/content-principles).
+Bring a real idea or a draft, develop original copy for one viewer, then turn it
+into a shootable Reel. The writing is not limited to the hook-template library.
+
+| Write | Produce | Learn |
+| --- | --- | --- |
+| Original hooks, scripts and social copy | Timing, on-screen text, shots, captions and brand edits | Compare actual retention, shares and actions |
+
+Use the same companion for TikTok, Shorts, carousels, Stories, captions and
+rewrites. No Instagram login is required for writing.
+
+[Install and use the writing companion](#content-principles-companion) ·
+[How the two skills work together](plugins/instagram-agent-codex/skills/lehari-content-principles/references/content-companion.md)
 
 ## Five views in 1.7
 
@@ -147,6 +164,43 @@ From a local clone, use `codex plugin marketplace add .` in the repository root 
 
 Use **IG Master Plugin - Codex - LeHari** if it appears under **Plugins → Skills**. For a supported workspace, use its ChatGPT web plugin upload or GitHub marketplace import to make the plugin available. If you have the ability to upload a custom skill, the skill folder is [here](plugins/instagram-agent-codex/skills/lehari-instagram-growth). Open a new Work chat on your phone once the skill is available to your account. The GitHub marketplace above installs it in Codex. Availability on other surfaces follows the ChatGPT account or workspace setup. [Skills in ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) · [Plugin installation and ZIP upload](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt)
 
+### Content Principles companion
+
+The Codex plugin includes `$lehari-content-principles` as its 15th skill.
+Remy's complete standalone source is downloaded from the original repository,
+not republished under LeHari's license. After updating the plugin, say
+**"Use $lehari-content-principles and install the full original companion in this project."**
+The companion checks the exact reviewed revision and the two file hashes.
+It is a one-time per-project setup and later works offline. If the assistant
+has not loaded it or cannot reach the source, it should say so.
+
+Alternatively, from a LeHari clone (the selected project can be any existing folder):
+
+```bash
+python3 plugins/instagram-agent-codex/skills/lehari-content-principles/scripts/install_upstream.py install --project "$PWD"
+python3 plugins/instagram-agent-codex/skills/lehari-content-principles/scripts/install_upstream.py status --project "$PWD"
+```
+
+The original README and full skill are saved in `.lehari-content-principles/`.
+Use the following prompts in Codex after installing; prefix commands with `$`
+or select them in the skill picker if supported:
+
+| Need | Prompt |
+| --- | --- |
+| New script | `$lehari-content-principles $ig-reel Write a 35-second Reel from these verified facts, in my voice.` |
+| Improve a hook | `$lehari-content-principles Give me three distinct openings for this real story, choose the strongest, then explain why.` |
+| Script audit | `$lehari-content-principles Review this script for the moments a viewer might leave. Rewrite it naturally.` |
+| Caption | `$lehari-content-principles $ig-caption Write a caption that adds to this video's actual payoff.` |
+| Daily strategy | `$lehari-instagram-growth Use Content Principles for today's original script, with a specific shot list and experiment.` |
+
+In a ChatGPT workspace that supports skill import, the existing **LeHari IG ZIP**
+has the companion instructions and installer. Where shell access is unavailable,
+import or attach the original [Content Principles skill](https://github.com/aiwithremy/content-principles)
+separately as its author describes. Then ask `@lehari-ig` to use both. Claude
+Code users can install the original directly according to its README and use
+LeHari's workflow as a separate project resource. Do not assume that Codex
+marketplace installation automatically installs a skill on another platform.
+
 ### Editing tools
 
 Local rendering needs Python 3.10+, FFmpeg and ffprobe, and Pillow for motion overlays. Use an FFmpeg build with H.264 encoding and subtitle rendering if you want burned-in captions. Optional speech transcription uses faster-whisper and a downloaded local model. Optional OpenCV face tracking and a local person-matte model power subject lock and foreground/background layers. The carousel renderer can use Chromium. Work can use the same local tools in an execution environment where they are available.
@@ -182,11 +236,12 @@ LeHari can collect the Insights fields your account and API provide, including a
 
 [Connect and publish](plugins/instagram-agent-codex/skills/lehari-instagram-growth/references/operations.md) · [Research and experiments](plugins/instagram-agent-codex/skills/lehari-instagram-growth/references/experiment-design.md)
 
-## The 14 skills in the plugin
+## The 15 skills in the plugin
 
 | Skill | What it does |
 | --- | --- |
 | `lehari-instagram-growth` | Edit originals, reuse a brand profile, run experiments, queue posts, and review Insights |
+| `lehari-content-principles` | Load the original writing companion for viewer-focused hooks, scripts, captions, and draft reviews |
 | `ig-reel` | Compare hooks and turn one into a timed Reel script |
 | `ig-viral` | Compare researched Reels with the account’s usual performance |
 | `ig-caption` | Draft captions with an action and a clear opening |
@@ -207,4 +262,4 @@ LeHari can collect the Insights fields your account and API provide, including a
 python3 -m unittest discover -s tests -p '*test*.py'
 ```
 
-The code is [MIT licensed](LICENSE). See [upstream credits](NOTICE.md) for Jake Schincariol’s Instagram Agent workflows and [font sources and licenses](plugins/instagram-agent-codex/skills/lehari-instagram-growth/assets/fonts/SOURCES.md) for the bundled typefaces. The LeHari presets are independently implemented and the sound cues are synthesized by the plugin.
+The code is [MIT licensed](LICENSE). See [upstream credits](NOTICE.md) for Jake Schincariol’s Instagram Agent workflows and Remy Gaskell’s independent Content Principles companion and [font sources and licenses](plugins/instagram-agent-codex/skills/lehari-instagram-growth/assets/fonts/SOURCES.md) for the bundled typefaces. The LeHari presets are independently implemented and the sound cues are synthesized by the plugin.

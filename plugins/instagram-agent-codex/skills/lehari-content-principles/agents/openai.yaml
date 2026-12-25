@@ -1,0 +1,4 @@
+interface:
+  display_name: "LeHari Content Principles"
+  short_description: "Original short-form writing with viewer psychology"
+  default_prompt: "Use $lehari-content-principles to develop or rewrite this idea in my own voice, without a hook template."

@@ -1,7 +1,7 @@
 ---
 name: ig-reel
 description: >-
-  Write an Instagram Reel from a raw idea - hook options off 26 formulas, the
+  Write an Instagram Reel from a raw idea - original hook options, optionally informed by 26 formulas, the
   spoken script, the on-screen text, and a timed beat sheet - in the user's own
   voice and scored before they shoot it. Use whenever the user wants a Reel, a
   short-form video script, a hook, a voiceover, "make a reel about X", "what
@@ -19,6 +19,8 @@ For a reference, log timecodes for first image, spoken hook, overlay, cuts, soun
 
 
 Use the [shared workflow guidance](./references/workspace.md) for project files, tool access and handoffs. Use a file with one spoken beat per line. Score the final hook and re-time after copy editing. The hooks and local language-dependent scores are tuned to English. Use the formula shapes in the user's chosen language and review natural phrasing and stakes manually. For scripts in languages commonly written without spaces, use a timed read or observed clip timings.
+
+When using the Content Principles companion, develop the script from the real viewer question and the creator's material first. The shape, three-formula selection, numerical thresholds, and loop/beat checks below are optional diagnostics, not required creative structures. Present three meaningfully different openings when useful; identify a hook family only if it actually fits. Do not assign a formula ID to a genuinely original hook merely to satisfy the log.
 
 Turns one raw idea into a Reel that somebody finishes.
 

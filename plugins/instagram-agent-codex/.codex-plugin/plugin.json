@@ -1,7 +1,7 @@
 {
   "name": "instagram-agent-codex",
-  "version": "1.7.0",
-  "description": "Explore competitors, plan daily shoots, track referrals and review experiments. Edit branded Reels with 70 presets and 10 sound effects.",
+  "version": "1.7.1",
+  "description": "Explore competitors, plan daily shoots, track referrals and review experiments. Edit branded Reels with 70 presets and 10 sound effects. Use the Content Principles writing companion for original short-form content.",
   "author": {
     "name": "Haris Memić (Lehari)",
     "url": "https://github.com/lehari1992"
@@ -23,8 +23,8 @@
   "skills": "./skills/",
   "interface": {
     "displayName": "IG Master Plugin - Codex - LeHari",
-    "shortDescription": "LeHari IG 1.7 · Viral Radar, Insights and editing",
-    "longDescription": "Explore competitors, plan daily shoots, track referrals and review experiments. Edit branded Reels with 70 presets and 10 sound effects.",
+    "shortDescription": "LeHari IG 1.7 · Content writing, Viral Radar, Insights",
+    "longDescription": "Explore competitors, plan daily shoots, track referrals and review experiments. Edit branded Reels with 70 presets and 10 sound effects. Use the Content Principles writing companion for original short-form content.",
     "developerName": "Haris Memić (Lehari)",
     "category": "Productivity",
     "websiteURL": "https://github.com/lehari1992/instagram-agent-codex",
@@ -32,7 +32,8 @@
       "Use $lehari-instagram-growth to edit my uploaded video using my brand colors, fonts, and editing style.",
       "Use ig-reel to score three Reel hooks and time my script.",
       "Use $lehari-instagram-growth to open LeHari IG 1.7, review competitors and tell me what to film today.",
-      "Use ig-profile to review these Instagram profile screenshots."
+      "Use ig-profile to review these Instagram profile screenshots.",
+      "Use $lehari-content-principles with $ig-reel to write an original Reel in my voice."
     ]
   }
 }

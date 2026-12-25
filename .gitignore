@@ -4,3 +4,5 @@ __pycache__/
 instagram-workspace/
 .env
 .env.*
+.lehari-content-principles/
+.lehari-content-install-*/

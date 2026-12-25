@@ -3,7 +3,7 @@
 ## From an idea to an Instagram post
 
 1. Use `ig-viral` to rank comparable posts by views divided by each account's recent median. Treat follower-based ratios as a separate fallback.
-2. Use `ig-reel` to draft three spoken openings, compare them, and turn the strongest one into a timed script with separate on-screen text.
+2. Use `lehari-content-principles` to load the full original writing skill, then `ig-reel` for opening alternatives and production timing. Develop the idea from the viewer's question instead of requiring a hook formula. [Companion installation and handoffs](../plugins/instagram-agent-codex/skills/lehari-content-principles/references/content-companion.md).
 3. Use `ig-human` for a copy edit and `ig-caption` for a preview and caption checks. The original lexical rules are tuned to English. Preserve local phrasing when editing in a different language.
 4. Bring confirmed post results back through `ig-audit` and use the findings in `ig-plan`.
 

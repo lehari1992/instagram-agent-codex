@@ -11,6 +11,8 @@ description: >-
 
 # ig-reel
 
+When a user supplies an Instagram link and asks for its spoken script or an adaptation, start with [ig-transcript](../ig-transcript/SKILL.md). Distinguish the actual speech, visible subtitles, and the post description. Do not invent missing dialogue. Apply the original writing workflow only after identifying the available reference evidence.
+
 ## Studio workflow
 
 For multi-step desktop work or a live view, open or reuse the [local Studio board](../lehari-instagram-growth/references/studio.md) before starting. Follow its reporting procedure throughout. Skip the window on request.

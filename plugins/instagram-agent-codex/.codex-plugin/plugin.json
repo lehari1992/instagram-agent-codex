@@ -1,7 +1,7 @@
 {
   "name": "instagram-agent-codex",
-  "version": "1.7.1",
-  "description": "Explore competitors, plan daily shoots, track referrals and review experiments. Edit branded Reels with 70 presets and 10 sound effects. Use the Content Principles writing companion for original short-form content.",
+  "version": "1.7.2",
+  "description": "Explore competitors, plan daily shoots, track referrals and review experiments. Edit branded Reels with 70 presets and 10 sound effects. Use the Content Principles writing companion for original short-form content. Analyze accessible Reel speech and subtitles with the IG Transcript skill.",
   "author": {
     "name": "Haris Memić (Lehari)",
     "url": "https://github.com/lehari1992"
@@ -23,8 +23,8 @@
   "skills": "./skills/",
   "interface": {
     "displayName": "IG Master Plugin - Codex - LeHari",
-    "shortDescription": "LeHari IG 1.7 · Content writing, Viral Radar, Insights",
-    "longDescription": "Explore competitors, plan daily shoots, track referrals and review experiments. Edit branded Reels with 70 presets and 10 sound effects. Use the Content Principles writing companion for original short-form content.",
+    "shortDescription": "LeHari IG 1.7 · Reel transcripts, content writing, Viral Radar, Insights",
+    "longDescription": "Explore competitors, plan daily shoots, track referrals and review experiments. Edit branded Reels with 70 presets and 10 sound effects. Use the Content Principles writing companion for original short-form content. Analyze accessible Reel speech and subtitles with the IG Transcript skill.",
     "developerName": "Haris Memić (Lehari)",
     "category": "Productivity",
     "websiteURL": "https://github.com/lehari1992/instagram-agent-codex",

@@ -1,12 +1,16 @@
-# LeHari IG 1.7.1 · Instagram Studio for ChatGPT Work and Codex
+# LeHari IG 1.7.2 · Instagram Studio for ChatGPT Work and Codex
 
 ![IG Master Plugin, LeHari for Codex, with film frames and an editing waveform](docs/images/ig-master-cover.jpg)
 
-[ChatGPT Work · LeHari IG 1.7 ZIP](https://raw.githubusercontent.com/lehari1992/instagram-agent-codex/main/downloads/LeHari-IG-ChatGPT-1.7.zip) · [Download the complete ZIP](https://github.com/lehari1992/instagram-agent-codex/archive/refs/heads/main.zip) · [Install](#install) · [Dashboard guide](plugins/instagram-agent-codex/skills/lehari-instagram-growth/references/radar.md)
+[ChatGPT · LeHari IG 1.7.2 ZIP](https://raw.githubusercontent.com/lehari1992/instagram-agent-codex/main/downloads/LeHari-IG-ChatGPT-1.7.2.zip) · [Download the complete ZIP](https://github.com/lehari1992/instagram-agent-codex/archive/refs/heads/main.zip) · [Install](#install) · [Dashboard guide](plugins/instagram-agent-codex/skills/lehari-instagram-growth/references/radar.md)
 
 **Šta da snimim danas?** Preuzmi ZIP, raspakuj ga i otvori projekat u Codexu ili instaliraj dodatak po uputstvu ispod. Za ChatGPT Work sa uvozom pojedinačnih vještina koristi prvi ZIP direktno kroz opciju za uvoz, bez raspakivanja. Nakon uvoza pozovi @lehari-ig. Otvaranje ZIP-a u običnom razgovoru samo po sebi ne instalira dodatak.
 
 > Moj profil je @____. Bavim se ____. Želim više ____. Otvori LeHari IG, pronađi direktne i srodne profile, provjeri šta im prolazi i predloži mi jedan Reel za danas. Pokaži izvore, tri uvoda, kadrove, cijelu skriptu i šta da mjerim poslije 72 sata. Ne objavljuj ništa.
+
+## New in 1.7.2 · Reel transcript
+
+Use `$ig-transcript` to inspect real speech or captions from an accessible Instagram Reel, or transcribe a provided audio or video file offline. The ChatGPT single-skill package includes the same workflow under `@lehari-ig`. Public Instagram links may expose only the post caption; the skill never treats that as verified speech.
 
 ## New in 1.7.1 · Content writing
 
@@ -236,13 +240,22 @@ LeHari can collect the Insights fields your account and API provide, including a
 
 [Connect and publish](plugins/instagram-agent-codex/skills/lehari-instagram-growth/references/operations.md) · [Research and experiments](plugins/instagram-agent-codex/skills/lehari-instagram-growth/references/experiment-design.md)
 
-## The 15 skills in the plugin
+## Read a Reel script from a link
+
+Use `$ig-transcript` with an Instagram Reel link, video, audio, SRT or VTT. It checks which spoken content or visible captions are available, separates the post description from the speech, and analyzes the hook, structure, payoff and CTA. For an original adaptation add `$lehari-content-principles` and `$ig-reel`. Public links may require accessible playback; a metadata result alone is not a spoken transcript. For local or authorized media the offline Whisper helper can produce timecoded speech without paid services.
+
+**Example:** `$ig-transcript Analyze what this Reel actually says, then use $ig-reel and $lehari-content-principles to write an original version in my voice: [Instagram link]`.
+
+[Transcript skill and offline commands](plugins/instagram-agent-codex/skills/ig-transcript/SKILL.md)
+
+## The 16 skills in the plugin
 
 | Skill | What it does |
 | --- | --- |
 | `lehari-instagram-growth` | Edit originals, reuse a brand profile, run experiments, queue posts, and review Insights |
 | `lehari-content-principles` | Load the original writing companion for viewer-focused hooks, scripts, captions, and draft reviews |
 | `ig-reel` | Compare hooks and turn one into a timed Reel script |
+| `ig-transcript` | Inspect accessible Reel speech, subtitles and timed transcripts before analyzing or adapting a reference |
 | `ig-viral` | Compare researched Reels with the account’s usual performance |
 | `ig-caption` | Draft captions with an action and a clear opening |
 | `ig-carousel` | Write slides, captions, and alt text, and render carousel images |

@@ -5,6 +5,10 @@ description: Use LeHari IG 1.7 for competitor research, Viral Radar, what to fil
 
 # IG Master Plugin - Codex - LeHari
 
+## Analyze a reference Reel link
+
+For a Reel link, spoken script, transcript, or what another creator says, first read [ig-transcript](../ig-transcript/SKILL.md). Obtain real speech or timecoded caption evidence before interpreting the hook and structure. If the link cannot be played or genuine subtitles are inaccessible, ask for the original media or transcript and do not infer dialogue from the post caption. When the user requests a new script, hand the verified analysis to Content Principles and ig-reel for an original script in the user's own voice. Reference analysis never authorizes publishing.
+
 ## LeHari IG 1.7
 
 When invoked alone, for strategy or for daily research, start with [the five-tab workflow](references/radar.md). Use the current account project. Present the interactive report in the conversation when supported, then one specific shoot, evidence and limitations in the user’s language. A bare invocation authorizes a read-only review of the configured account. If the account or niche is unknown, collect them first. For other tasks keep the existing specialized routes.
